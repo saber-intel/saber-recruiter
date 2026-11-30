@@ -1,6 +1,6 @@
 # Saber Recruiter
 
-[![CI](https://github.com/saber-intel/saber-recuirter/actions/workflows/ci.yml/badge.svg)](https://github.com/saber-intel/saber-recuirter/actions/workflows/ci.yml)
+[![CI](https://github.com/saber-intel/saber-recruiter/actions/workflows/ci.yml/badge.svg)](https://github.com/saber-intel/saber-recruiter/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 React admin dashboard for the Saber recruitment platform: jobs, applications, company profile, and recruiter analytics.
